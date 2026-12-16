@@ -1,0 +1,22 @@
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+
+# Local model cache created inside the project
+/Assistant/Users/
+
+# Trained weights and checkpoints (large, can be regenerated)
+trained_adapter/
+training_checkpoints/
+*.safetensors
+*.bin
+*.pth
+optimizer.pt
+scheduler.pt
+
+# Secrets and macOS files
+.env
+.env.*
+.DS_Store
